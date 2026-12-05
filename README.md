@@ -1,7 +1,6 @@
 # Ex.No.7 – Develop a Prompt-Based Application Tailored to Personal Needs
 
-**Date:**
-**Register No.:**
+**Register No.: 212223240046**
 
 ---
 
